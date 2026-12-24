@@ -25,6 +25,4 @@ Institution: IOE, Pulchowk Campus
 - lab7-pt: Packet Tracer network design
 - lab8-design: Network design and cost estimation
 
-## Group Members
-
-Add group member names and roll numbers here.
+Anuja Gyawali - 079BCT020
