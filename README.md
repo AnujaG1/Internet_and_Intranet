@@ -26,3 +26,11 @@ Institution: IOE, Pulchowk Campus
 - lab8-design: Network design and cost estimation
 
 Anuja Gyawali - 079BCT020
+
+## Second Server
+- VM2: ns2.team07.bct.lab
+- VM2 IP: 192.168.56.11
+- Lab domain: team07.bct.lab
+
+## Members
+- Anuja Gyawali (079BCT020)
